@@ -13,7 +13,7 @@ A custom AI chatbot embodying **Siggy**, the cosmic feline mascot of [Ritual](ht
 ## Tech Stack
 
 - **Next.js 16** (App Router)
-- **Google Gemini 2.0 Flash** (free API)
+- **Google Gemini 3.0 Flash** (free API)
 - **Tailwind CSS 4**
 - **TypeScript**
 
